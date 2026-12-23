@@ -1,0 +1,13 @@
+<svg viewBox="0 0 620 156" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="#52caff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+ <defs>
+ <g id="valve"><path d="M-13-10 13 10V-10L-13 10Z" fill="#132867"/><path d="M0 0V-18M-9-18H9"/></g>
+ <g id="dial"><circle r="13" fill="#132867"/><path d="M-8 0h2M8 0H6M0-8v2M-2 2l7-7"/></g>
+ <g id="vessel"><path d="M0 0q0-13 28-13T56 0v67q0 13-28 13T0 67Z" fill="#132867"/><path d="M0 0h56M0 67h56M6 75v14h44V75M-5 89h66M43 14v41h5V14Z"/><path d="M4 39h30M4 46h24M4 53h18" stroke-width="1"/></g>
+ </defs>
+ <path d="M0 80h42V22h104v17M146 119v15h97V92h47m36 0h62v42h111v-15m0-80V22h84v76h37M186 92h57M190 92V67m151 25V53m-33 20V36h119v40h43M60 121h58m425-52h77"/>
+ <use href="#vessel" x="118" y="46"/><use href="#vessel" x="470" y="46"/>
+ <use href="#valve" x="79" y="22"/><use href="#valve" x="213" y="134"/><use href="#valve" x="367" y="36"/><use href="#valve" x="447" y="134"/>
+ <use href="#dial" x="190" y="54"/><use href="#dial" x="341" y="68"/><use href="#dial" x="583" y="47"/>
+ <circle cx="308" cy="92" r="18" fill="#132867"/><path d="m295 80 28 12-28 12ZM298 108l-7 12h34l-7-12M47 61l-5-7-5 7m225 26 7 5-7 5m145 32 7 5-7 5"/>
+ <path d="M190 41V10h151v45M549 69v60h-33" stroke-dasharray="4 5" stroke-width="1.5"/>
+</svg>
